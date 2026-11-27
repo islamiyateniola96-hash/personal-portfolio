@@ -1,0 +1,297 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #131720;
+    padding: 0px 20px;
+}
+h2 {
+    color: white;
+    padding: 12px 50px;
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #131720;
+    align-items: center;
+     font-family: sans-serif;
+}
+.contact a {
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+}
+hr {
+    border-color: grey;
+    padding: 0% 50%;
+}
+h3 {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 100px;
+    padding: 0% 20%;
+    margin-bottom: 2px;
+}
+p {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    padding: 0% 20%;
+    margin-top: 0px;
+}
+.both a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    gap: 5px;
+}
+.see {
+    padding: 0px 20px;
+    background-color: aqua;
+    border-radius: 50px;
+    color: #131720;
+    margin-left: 20%;
+}
+.hire {
+    padding: 0px 50px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 50px;
+    margin-left: 5%;
+}
+h1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    font-weight: bolder;
+    padding-left: 20%;
+}
+.three a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    gap: 5px;
+    padding: 0px 20px;
+}
+.work{
+    padding: 0px 20px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 50px;
+    margin-left: 20%;
+    background-color: white;
+    color: #131720;
+}
+.web {
+    padding: 0px 20px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 50px;
+    margin-left: 2px;
+    }
+.design {
+    padding: 0px 20px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 50px;
+    margin-left: 2px;
+}
+.writing {
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 50px;
+    margin-left: 2px;
+}
+h4 {
+    padding-left: 20%;
+    color: white;
+}
+section {
+    Width: 100%;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+
+#project div{
+    Gap: 100px;
+    Padding: 30px 0;
+    Border-bottom: 1px solid #333;
+    display: flex;
+}
+
+span {
+    Width: 100px;
+    Color: gray;
+    Font-size: 14px;
+    padding-left: 20%;
+}
+
+.project-info h3 {
+    Margin: 0 0 8px 0;
+    Font-size: 22px;
+    Color: white;
+}
+
+.project-info p {
+    Margin: 0;
+    Color: gray;
+    Font-size: 15px;
+}
+#web_building {
+    font-size: 20px;
+}
+#niffy {
+    font-size: 20px;
+}
+#port {
+    font-size: 20px;
+}
+#bus hr {
+    padding-left: 20%;
+    padding-bottom: 5px;
+}
+#about-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding-left: 20%;
+}
+#about-container img {
+    width: 400px;
+    border: none;
+    border-radius: 20px;
+}
+#about-text h2 {
+    margin-left: 0;
+    font-size: 50px;
+    margin-top: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 0;
+}
+#para {
+    margin-left: 48px;
+    font-size: 20px;
+    margin-top: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+    color: white;
+}
+#build {
+    font-size: 40px;
+}
+#html {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 10px;
+}
+#skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+#skill h3 {
+    margin-bottom: 5px;
+}
+#skill p {
+    margin: 10px 0;
+}
+#tools {
+    grid-column: 1;
+}
+#let-work{
+    font-size: 30px;
+    padding-left: 20%;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+#tell{
+    color: white;
+    font-size: 25px;
+    padding-left: 20%;
+    padding-top: 0;
+    margin-top: 0;
+    font-weight: normal;
+    font-family: 'Times New Roman', Times, serif;
+}
+#copy {
+    font-size: smaller;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+}
+a {
+    padding-left: 20%;
+    font-size: 30px;
+    margin-top: 0;
+    color: aqua;
+}
+#li{
+    font-size: smaller;
+    margin: 2px;
+    padding: 2px;
+}
+footer {
+    display: flex;
+    padding-right: 50px;
+}
+#contact {
+    Display: grid;
+    Grid-template-columns: 2fr 1fr;
+    Gap: 20px;
+    Padding: 50px 20px;
+    Color: white;
+
+}
+#contact-info h1 {
+    Font-size: 30px;
+    Margin-bottom: 5px;
+    margin-top: 0px;
+    padding-left: 20%;
+}
+#contact-info p {
+    Margin-bottom: 25px;
+    Line-height: 1.6;
+}
+#contact-info a {
+    Font-size: 25px;
+    Font-weight: bold;
+}
+#contact-form form {
+        Display: flex;
+    Flex-direction: column;
+}
+#contact-form label {
+    Margin-bottom: 10px;
+    Font-weight: bold;
+}
+#contact-form input, #contact-form textarea {
+    Background: #1b263f;
+    Border: none;
+    Padding: 15px;
+    Margin-bottom: 25px;
+    Color: white;
+    Border-radius: 8px;
+}
+#contact-form button {
+    Background: #f5b900;
+    Padding: 16px;
+    Border: none;
+    Border-radius: 30px;
+    Cursor: pointer;
+    Font-weight: bold;
+}
+h1 {
+    padding-left: 20%;
+}
